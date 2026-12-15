@@ -71,6 +71,7 @@ h1,h2,h3 { font-family: Oswald, sans-serif; font-weight: 600; }
 .contact h2 { font-size: clamp(65px,10vw,120px); line-height: .95; margin: 25px 0; }
 .contact p { color: #aaa49b; font-size: 14px; margin-bottom: 28px; }
 .social-links { display: flex; justify-content: center; gap: 35px; margin-top: 65px; font-size: 11px; color: #aaa49b; }
+.social-links-br { border-bottom:1px solid orange; border-radius:0px 0px 8px 0px;}
 .footer { padding: 25px 7vw; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 20px; color: #77716a; font-size: 9px; letter-spacing: 1px; }
 @media (max-width: 800px) {
   .site-header { padding: 0 6vw; }
