@@ -28,7 +28,7 @@ h1,h2,h3 { font-family: Oswald, sans-serif; font-weight: 600; }
 .button { display: inline-flex; align-items: center; gap: 25px; padding: 14px 19px; font-size: 12px; font-weight: 700; }
 .button-primary { background: var(--accent); color: #17110a; transition: transform .2s, background .2s; }
 .button-primary:hover { background: #ffc06e; transform: translateY(-3px); }
-.text-link { color: var(--text); font-size: 12px; border-bottom: 1px solid var(--accent); padding-bottom: 5px; }
+.text-link { color: var(--text); font-size: 12px; border-bottom: 1px solid var(--accent); padding: 5px; border-radius:10px 0px; background-color:rgb(21,21,21);}
 .text-link span { color: var(--accent); margin-left: 8px; }
 .hero-index { position: absolute; right: 7vw; top: 50%; writing-mode: vertical-rl; color: #827d76; font-size: 9px; letter-spacing: 2px; }
 .hero-index span { color: var(--accent); }
@@ -71,7 +71,7 @@ h1,h2,h3 { font-family: Oswald, sans-serif; font-weight: 600; }
 .contact h2 { font-size: clamp(65px,10vw,120px); line-height: .95; margin: 25px 0; }
 .contact p { color: #aaa49b; font-size: 14px; margin-bottom: 28px; }
 .social-links { display: flex; justify-content: center; gap: 35px; margin-top: 65px; font-size: 11px; color: #aaa49b; }
-.social-links-br { border-bottom:1px solid orange; border-radius:0px 0px 8px 0px;}
+.social-links-br { border-bottom:1px solid orange; border-radius:0px 0px 10px 0px; padding:10px; background-color:#161515}
 .footer { padding: 25px 7vw; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 20px; color: #77716a; font-size: 9px; letter-spacing: 1px; }
 @media (max-width: 800px) {
   .site-header { padding: 0 6vw; }
