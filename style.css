@@ -99,7 +99,7 @@ h1,h2,h3 { font-family: Oswald, sans-serif; font-weight: 600; }
   .scroll-line { display: none; }
   .film-grid, .bts-grid { grid-template-columns: 1fr; }
   .featured, .bts-one { grid-column: auto; }
-  .featured .film-thumb, .film-thumb { height: 260px; }
+  .featured .film-thumb, .film-thumb { height: 250px; }
   .social-links { gap: 18px; flex-wrap: wrap; }
   .footer { flex-direction: column; align-items: flex-start; }
 }
