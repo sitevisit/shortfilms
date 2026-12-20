@@ -16,3 +16,10 @@ nav.querySelectorAll("a").forEach(link => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+
+// Remove the intro overlay after its animation. The page itself is already loaded underneath.
+const filmIntro = document.getElementById("filmIntro");
+if (filmIntro) {
+  window.setTimeout(() => filmIntro.remove(), 2100);
+}
