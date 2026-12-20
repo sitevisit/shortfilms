@@ -143,3 +143,38 @@ h1,h2,h3 { font-family: Oswald, sans-serif; font-weight: 600; }
   .film-intro { animation-duration: .01ms; animation-delay: .01ms; }
   .clapper-wrap, .clapper-top, .intro-caption, .film-intro::after { animation-duration: .01ms; animation-delay: 0ms; }
 }
+/*whatsapp button*/
+.whatsapp-float {
+    position: fixed;
+    width: 58px;
+    height: 58px;
+    right: 25px;
+    bottom: 25px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    transition: transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-float svg {
+    width: 32px;
+    height: 32px;
+}
+
+@media (max-width: 600px) {
+    .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        right: 18px;
+        bottom: 18px;
+    }
+}
